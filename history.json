@@ -1,7 +1,7 @@
 {
   "schema": 12,
   "game_session_id": "ecb441b93b364f908434e5693b96ae81",
-  "observation_count": 42,
+  "observation_count": 43,
   "observations_are_not_turns": true,
   "observations": [
     {
@@ -672,6 +672,22 @@
       "research_id": 2,
       "explored_tiles": 525,
       "visible_tiles": 231,
+      "roads_visible": 14,
+      "mines_visible": 2,
+      "irrigation_visible": 1
+    },
+    {
+      "observed_utc": "2026-12-06T13:43:14.1366225Z",
+      "game_year": "1750 BC",
+      "city_count": 6,
+      "total_population": 11,
+      "owned_units": 9,
+      "workers": 1,
+      "city_maintenance": 0,
+      "treasury": 267,
+      "research_id": 8,
+      "explored_tiles": 546,
+      "visible_tiles": 241,
       "roads_visible": 14,
       "mines_visible": 2,
       "irrigation_visible": 1
