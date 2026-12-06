@@ -1,27 +1,11 @@
 {
   "schema": 12,
-  "game_session_id": "0c52a046f61e45b582706499ac2846ed",
-  "observation_count": 2,
+  "game_session_id": "ecb441b93b364f908434e5693b96ae81",
+  "observation_count": 1,
   "observations_are_not_turns": true,
   "observations": [
     {
-      "observed_utc": "2026-11-24T05:29:00.7995606Z",
-      "game_year": "1160 AD",
-      "city_count": 41,
-      "total_population": 332,
-      "owned_units": 141,
-      "workers": 30,
-      "city_maintenance": 138,
-      "treasury": 207,
-      "research_id": 30,
-      "explored_tiles": 3005,
-      "visible_tiles": 707,
-      "roads_visible": 469,
-      "mines_visible": 147,
-      "irrigation_visible": 213
-    },
-    {
-      "observed_utc": "2026-12-06T11:01:40.2795244Z",
+      "observed_utc": "2026-12-06T11:15:09.5506763Z",
       "game_year": "4000 BC",
       "city_count": 1,
       "total_population": 1,
