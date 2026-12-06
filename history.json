@@ -1,7 +1,7 @@
 {
   "schema": 12,
   "game_session_id": "ecb441b93b364f908434e5693b96ae81",
-  "observation_count": 164,
+  "observation_count": 165,
   "observations_are_not_turns": true,
   "observations": [
     {
@@ -2625,6 +2625,22 @@
       "explored_tiles": 1029,
       "visible_tiles": 628,
       "roads_visible": 231,
+      "mines_visible": 35,
+      "irrigation_visible": 2
+    },
+    {
+      "observed_utc": "2026-12-06T20:24:21.4819572Z",
+      "game_year": "90 BC",
+      "city_count": 39,
+      "total_population": 117,
+      "owned_units": 78,
+      "workers": 36,
+      "city_maintenance": 6,
+      "treasury": 937,
+      "research_id": 7,
+      "explored_tiles": 1029,
+      "visible_tiles": 623,
+      "roads_visible": 237,
       "mines_visible": 35,
       "irrigation_visible": 2
     }
