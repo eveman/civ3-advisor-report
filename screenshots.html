@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Civ3 Strategic Advisor — снимок игры</title>
+<style>
+:root{color-scheme:dark;font-family:Segoe UI,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#0c1422;color:#e4eaf5;font-size:14px}
+header{padding:22px max(18px,5vw);background:#192d45;border-bottom:1px solid #466079}
+a{color:#98cbff}h1{font-size:21px;margin:0 0 9px;color:#ebc878}
+nav{display:flex;gap:18px;flex-wrap:wrap}main{max-width:1550px;margin:auto;padding:24px max(16px,3vw)}
+.box{border:1px solid #334d6e;background:#15263a;border-radius:12px;padding:17px}
+#frame{display:none;margin-top:20px;border-radius:8px;background:#05090e;border:1px solid #466079;max-width:100%;height:auto}
+.note{color:#acc0d2;font-size:13px;line-height:1.55}#state{font-size:16px;font-weight:600}
+</style>
+</head>
+<body>
+<header><h1>Civ3 Strategic Advisor — снимок игры</h1>
+<nav><a href="index.html">Состояние</a><a href="map.html">Карта</a><a href="advisor.html">Советник</a><a href="economy.html">Экономика</a></nav></header>
+<main><div class="box"><div id="state">Проверяю опубликованный снимок...</div>
+<p class="note" id="meta"></p>
+<p class="note">На сайте доступен только последний разрешённый снимок игры. Скриншоты размещены в публичном репозитории и могут остаться в истории Git даже после удаления. Здесь не публикуются сами SAV.</p></div>
+<img id="frame" alt="Последний опубликованный снимок окна Civilization III">
+<script>
+'use strict';
+const state=document.getElementById('state'),meta=document.getElementById('meta'),frame=document.getElementById('frame');
+async function read(path){const r=await fetch(path+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(path+' HTTP '+r.status);return r.json();}
+(async()=>{try{
+ const [game,shot]=await Promise.all([read('state.json'),read('screenshots/latest.json')]);
+ if(shot.schema!==15 || !shot.available || shot.game_session_id!==game.game_session_id ||
+    shot.path!=='screenshots/latest.png' || !/^[A-Fa-f0-9]{64}$/.test(shot.image_sha256||'')){
+   state.textContent='Для текущей партии публичного снимка пока нет.';
+   meta.textContent='В агенте должно быть отдельно включено разрешение на публикацию снимков. После этого сделай новый снимок Ctrl+Shift+F9 или новое сохранение при активном окне игры.';
+   return;
+ }
+ state.textContent='Последний снимок: '+(shot.game_year||game.game_year||'игра');
+ meta.textContent='Сделан (UTC): '+(shot.captured_utc||'?')+' · Источник: '+(shot.trigger||'?')+' · Партия: '+(shot.game_session_id||'?');
+ frame.src='screenshots/latest.png?v='+encodeURIComponent(shot.image_sha256);
+ frame.style.display='block';
+ frame.onerror=()=>{frame.style.display='none';state.textContent='Метаданные доступны, но изображение пока не загружается. Попробуй обновить страницу.';};
+}catch(e){state.textContent='Данные снимка недоступны';meta.textContent=e.message;}})();
+</script></main></body></html>
