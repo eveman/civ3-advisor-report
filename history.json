@@ -5,22 +5,6 @@
   "observations_are_not_turns": true,
   "observations": [
     {
-      "observed_utc": "2026-12-20T14:50:54.3265005Z",
-      "game_year": "340 AD",
-      "city_count": 41,
-      "total_population": 142,
-      "owned_units": 82,
-      "workers": 5,
-      "city_maintenance": 16,
-      "treasury": 289,
-      "research_id": 19,
-      "explored_tiles": 764,
-      "visible_tiles": 680,
-      "roads_visible": 161,
-      "mines_visible": 18,
-      "irrigation_visible": 15
-    },
-    {
       "observed_utc": "2026-12-20T14:51:54.3724986Z",
       "game_year": "350 AD",
       "city_count": 41,
@@ -3203,6 +3187,22 @@
       "roads_visible": 121,
       "mines_visible": 9,
       "irrigation_visible": 2
+    },
+    {
+      "observed_utc": "2026-12-27T09:53:55.6732788Z",
+      "game_year": "3150 BC",
+      "city_count": 1,
+      "total_population": 2,
+      "owned_units": 6,
+      "workers": 1,
+      "city_maintenance": 0,
+      "treasury": 76,
+      "research_id": 2,
+      "explored_tiles": 45,
+      "visible_tiles": 45,
+      "roads_visible": 2,
+      "mines_visible": 1,
+      "irrigation_visible": 0
     }
   ]
 }
