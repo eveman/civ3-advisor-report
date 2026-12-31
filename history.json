@@ -1,7 +1,7 @@
 {
   "schema": 12,
   "game_session_id": "0aea394b90d74900af26740d0b33b658",
-  "observation_count": 11,
+  "observation_count": 12,
   "observations_are_not_turns": true,
   "observations": [
     {
@@ -179,6 +179,22 @@
       "roads_visible": 232,
       "mines_visible": 41,
       "irrigation_visible": 15
+    },
+    {
+      "observed_utc": "2026-12-31T11:51:51.2697403Z",
+      "game_year": "Unknown",
+      "city_count": 48,
+      "total_population": 266,
+      "owned_units": 167,
+      "workers": 31,
+      "city_maintenance": 41,
+      "treasury": 63,
+      "research_id": 31,
+      "explored_tiles": 5504,
+      "visible_tiles": 725,
+      "roads_visible": 298,
+      "mines_visible": 71,
+      "irrigation_visible": 34
     }
   ]
 }
